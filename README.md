@@ -12,11 +12,10 @@ for the spec-rego campaign.
 
 - `DESK.json` — campaign marker (`spec-rego`)
 - `src/lang/not.js` — the L021-not implementation
-- `test/L021-not.js` — tests
 - `docs/leaves/L021-not.md` — leaf notes
 
 ## Run it
 
 ```sh
-node --test test/L021-not.js
+node --check src/lang/not.js
 ```
